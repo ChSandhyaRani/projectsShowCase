@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app-container {
+  font-family: Roboto;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.navbar {
+  background-color: #ffffff;
+  padding: 10px;
+}
+
+.logo {
+  width: 150px;
+}
+
+.select-container {
+  margin: 20px;
+}
+
+.dropdown {
+  padding: 8px;
+  font-size: 16px;
+  width: 200px;
+}
+
+.projects-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.project-item {
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 6px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-img {
+  width: 100%;
+  height: auto;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+}
+
+.failure-view {
+  text-align: center;
+  padding: 40px;
+}
+
+.failure-img {
+  width: 300px;
+  margin-bottom: 20px;
+}
